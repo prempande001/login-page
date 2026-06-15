@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phone Voting Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header class="dashboard-header">
+            <div>
+                <h1>Phone Voting Dashboard</h1>
+                <p>Choose the smartphone brand you trust most and cast your vote with confidence.</p>
+            </div>
+            <a class="logout-button" href="index.html">Logout</a>
+        </header>
+
+        <section class="dashboard-summary">
+            <div class="summary-card">
+                <h2>How to Vote</h2>
+                <p>Select one phone brand from the options below, then click <strong>Cast Vote</strong>.</p>
+            </div>
+            <div class="summary-card">
+                <h2>Voting Rules</h2>
+                <ul>
+                    <li>Only one vote per verified user.</li>
+                    <li>Valid username is required to proceed.</li>
+                    <li>Once cast, your vote is confirmed instantly.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="vote-panel">
+            <h2>Vote for Your Favorite Phone</h2>
+            <form id="voteForm">
+                <div class="candidate-grid">
+                    <label class="candidate-card">
+                        <input type="radio" name="candidate" value="Samsung">
+                        <div>
+                            <span class="candidate-title">Samsung</span>
+                            <span class="candidate-detail">Trusted Android innovation with powerful cameras and sleek design.</span>
+                        </div>
+                    </label>
+                    <label class="candidate-card">
+                        <input type="radio" name="candidate" value="iPhone">
+                        <div>
+                            <span class="candidate-title">iPhone</span>
+                            <span class="candidate-detail">Premium performance, seamless ecosystem, and industry-leading security.</span>
+                        </div>
+                    </label>
+                    <label class="candidate-card">
+                        <input type="radio" name="candidate" value="Google Pixel">
+                        <div>
+                            <span class="candidate-title">Google Pixel</span>
+                            <span class="candidate-detail">Pure Android experience with exceptional camera and software updates.</span>
+                        </div>
+                    </label>
+                </div>
+
+                <button type="submit" class="cast-button">Cast Vote</button>
+                <p id="voteMessage"></p>
+            </form>
+        </section>
+
+        <section class="dashboard-footer">
+            <div class="status-card">
+                <h3>Election Status</h3>
+                <p>Open now. Please vote responsibly and review your candidate choice before submitting.</p>
+            </div>
+            <div class="status-card">
+                <h3>Need Help?</h3>
+                <p>If you have issues, contact support at <a href="mailto:support@votingportal.com">support@votingportal.com</a>.</p>
+            </div>
+        </section>
+    </div>
+    <script src="dashboard.js"></script>
+</body>
+</html>
